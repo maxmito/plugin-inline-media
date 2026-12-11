@@ -1,0 +1,31 @@
+{
+  "name": "plugin-inline-media",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Experimental inline image previews for Twilio Flex Conversations",
+  "scripts": {
+    "start": "twilio flex:plugins:start",
+    "build": "twilio flex:plugins:build",
+    "deploy": "twilio flex:plugins:deploy"
+  },
+  "dependencies": {
+    "@twilio/flex-plugin": "^6.0.0"
+  },
+  "devDependencies": {
+    "@twilio/flex-ui": "^2.0.0",
+    "@twilio/flex-plugin-scripts": "^6.0.0",
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "@types/react": "^17.0.0",
+    "@types/react-dom": "^17.0.0",
+    "typescript": "^4.9.5"
+  },
+  "peerDependencies": {
+    "react": "^17.0.0",
+    "react-dom": "^17.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maxmito/plugin-inline-media.git"
+  }
+}
