@@ -1,8 +1,18 @@
 # Inline Media for Twilio Flex
 
-Experimental v0.1.0 — not yet build-tested or verified in a live Flex instance.
+**Version 1.0.0 · MIT License · Live Flex tested**
+
+The project maintainer has confirmed successful operation on a live Twilio Flex instance with WhatsApp. Exact Flex UI and dependency versions have not been recorded; Webchat and other channels have not been independently verified.
 
 Adds inline image previews to agent-side conversation message bubbles in Flex UI 2.x. Designed for Conversations-based WhatsApp and Webchat. Existing attachment controls remain available; non-image attachments are unchanged. Clicking a preview requests a fresh temporary media URL and opens the full image.
+
+## Features
+
+- Inline image previews directly in the agent conversation panel.
+- Incoming and outgoing Conversations media supported by the message component.
+- Click to open a full-size image using a fresh temporary URL.
+- Original attachment controls preserved, including non-image downloads.
+- No additional backend or storage required.
 
 ## Requirements
 
