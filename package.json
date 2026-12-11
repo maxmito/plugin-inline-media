@@ -1,8 +1,8 @@
 {
   "name": "plugin-inline-media",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
-  "description": "Experimental inline image previews for Twilio Flex Conversations",
+  "description": "Inline image previews for Twilio Flex UI 2.x and WhatsApp conversations",
   "scripts": {
     "start": "twilio flex:plugins:start",
     "build": "twilio flex:plugins:build",
@@ -27,5 +27,15 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/maxmito/plugin-inline-media.git"
-  }
+  },
+  "license": "MIT",
+  "keywords": [
+    "twilio",
+    "twilio-flex",
+    "whatsapp",
+    "flex-plugin",
+    "inline-media",
+    "react",
+    "typescript"
+  ]
 }
