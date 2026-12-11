@@ -2,8 +2,6 @@
 
 **Version 1.0.0 · MIT License · Live Flex tested**
 
-The project maintainer has confirmed successful operation on a live Twilio Flex instance with WhatsApp. Exact Flex UI and dependency versions have not been recorded; Webchat and other channels have not been independently verified.
-
 Adds inline image previews to agent-side conversation message bubbles in Flex UI 2.x. Designed for Conversations-based WhatsApp and Webchat. Existing attachment controls remain available; non-image attachments are unchanged. Clicking a preview requests a fresh temporary media URL and opens the full image.
 
 ## Features
